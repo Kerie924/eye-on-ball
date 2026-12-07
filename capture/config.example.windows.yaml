@@ -2,7 +2,7 @@
 # Installs to C:\LanceOn\  (visible folder; no ProgramData required)
 # Override root with env var LANCEON_HOME if needed.
 
-api_url: https://api.lanceonpara.com.br
+api_url: 
 device_key: PASTE_DEVICE_KEY_FROM_ADMIN_PANEL
 
 buffer_seconds: 300
@@ -29,14 +29,14 @@ button_hub:
 cameras:
   - index: 1
     name: Camera 1
-    rtsp_url: rtsp://admin:password@192.168.1.101:554/cam/realmonitor?channel=1&subtype=0
+    rtsp_url: rtsp://username:password@192.168.1.1:554/cam/realmonitor?channel=1&subtype=0
     button:
       type: serial_hub
       trigger_on: "1"
 
   - index: 2
     name: Camera 2
-    rtsp_url: rtsp://admin:password@192.168.1.102:554/cam/realmonitor?channel=1&subtype=0
+    rtsp_url: rtsp://username:password@192.168.1.2:554/cam/realmonitor?channel=1&subtype=0
     button:
       type: serial_hub
       trigger_on: "2"
