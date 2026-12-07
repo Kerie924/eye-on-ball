@@ -2,7 +2,7 @@
 # Copy to /etc/lance-on/config.yaml on the Raspberry Pi
 # Up to 6 cameras per court.
 
-api_url: http://13.210.97.155:8000
+api_url: 
 device_key: PASTE_DEVICE_KEY_FROM_ADMIN_PANEL
 
 buffer_seconds: 300
@@ -16,7 +16,7 @@ queue_max_mb: 4096
 upload_retry_seconds: 20
 
 # Bottom ad banner burned into every uploaded clip
-watermark_path: assets/video-watermark.jpeg
+watermark_path: 
 # Logo height as % of video frame (5–40). Edit this value anytime — no code change needed.
 watermark_height_percent: 16
 
@@ -25,14 +25,14 @@ watermark_height_percent: 16
 cameras:
   - index: 1
     name: Camera 1
-    rtsp_url: rtsp://admin:password@192.168.1.101:554/cam/realmonitor?channel=1&subtype=0
+    rtsp_url: rtsp://username:password@192.168.1.1:554/cam/realmonitor?channel=1&subtype=0
     button:
       type: gpio
       pin: 17
 
   - index: 2
     name: Camera 2
-    rtsp_url: rtsp://admin:password@192.168.1.102:554/cam/realmonitor?channel=1&subtype=0
+    rtsp_url: rtsp://username:password@192.168.1.2:554/cam/realmonitor?channel=1&subtype=0
     button:
       type: gpio
       pin: 22
@@ -40,15 +40,15 @@ cameras:
 
   # - index: 3
   #   name: Camera 3
-  #   rtsp_url: rtsp://admin:password@192.168.1.103:554/cam/realmonitor?channel=1&subtype=0
+  #   rtsp_url: rtsp://username:password@192.168.1.3:554/cam/realmonitor?channel=1&subtype=0
   # - index: 4
   #   name: Camera 4
-  #   rtsp_url: rtsp://admin:password@192.168.1.104:554/cam/realmonitor?channel=1&subtype=0
+  #   rtsp_url: rtsp://username:password@192.168.1.4:554/cam/realmonitor?channel=1&subtype=0
   # - index: 5
   #   name: Camera 5
-  #   rtsp_url: rtsp://admin:password@192.168.1.105:554/cam/realmonitor?channel=1&subtype=0
+  #   rtsp_url: rtsp://username:password@192.168.1.5:554/cam/realmonitor?channel=1&subtype=0
   # - index: 6
   #   name: Camera 6
-  #   rtsp_url: rtsp://admin:password@192.168.1.106:554/cam/realmonitor?channel=1&subtype=0
+  #   rtsp_url: rtsp://username:password@192.168.1.6:554/cam/realmonitor?channel=1&subtype=0
 
 data_dir: /var/lib/lance-on
